@@ -35,10 +35,10 @@ npm run build
 
 ## Deploy to GitHub Pages
 
-The production build uses the `/WatermarkCheck/` base path required by this repository's GitHub Pages URL.
+The production build uses the `/GlyphTrace/` base path required by this repository's GitHub Pages URL.
 
 ```bash
 npm run deploy
 ```
 
-The command builds the app and publishes `dist/` to the `gh-pages` branch. The public site is available at `https://aiomni.github.io/WatermarkCheck/` after GitHub finishes the Pages deployment.
+The command builds the app and publishes `dist/` to the `gh-pages` branch. The public site is available at `https://aiomni.github.io/GlyphTrace/` after GitHub finishes the Pages deployment.
