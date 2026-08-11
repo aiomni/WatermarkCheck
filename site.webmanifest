@@ -1,0 +1,17 @@
+{
+  "name": "GlyphTrace — Hidden Text Inspector",
+  "short_name": "GlyphTrace",
+  "description": "Private, browser-based invisible Unicode and hidden text analysis.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080604",
+  "theme_color": "#d96a32",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
