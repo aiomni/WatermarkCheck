@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://aiomni.github.io/WatermarkCheck/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aiomni.github.io/WatermarkCheck/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aiomni.github.io/WatermarkCheck/?lang=zh" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aiomni.github.io/WatermarkCheck/" />
+    <loc>https://aiomni.github.io/GlyphTrace/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aiomni.github.io/GlyphTrace/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aiomni.github.io/GlyphTrace/?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aiomni.github.io/GlyphTrace/" />
   </url>
   <url>
-    <loc>https://aiomni.github.io/WatermarkCheck/?lang=zh</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aiomni.github.io/WatermarkCheck/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aiomni.github.io/WatermarkCheck/?lang=zh" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aiomni.github.io/WatermarkCheck/" />
+    <loc>https://aiomni.github.io/GlyphTrace/?lang=zh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aiomni.github.io/GlyphTrace/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aiomni.github.io/GlyphTrace/?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aiomni.github.io/GlyphTrace/" />
   </url>
 </urlset>

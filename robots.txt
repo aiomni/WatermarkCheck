@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aiomni.github.io/WatermarkCheck/sitemap.xml
-
+Sitemap: https://aiomni.github.io/GlyphTrace/sitemap.xml
