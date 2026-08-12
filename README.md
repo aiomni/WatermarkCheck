@@ -17,6 +17,8 @@ GlyphTrace does **not** claim to identify every AI-generated text or every provi
 
 The app ships with localized titles and descriptions, canonical and `hreflang` links, Open Graph and Twitter cards, Schema.org `WebApplication` structured data, a web manifest, favicon, and crawler rules. English is canonical at `/`; the crawlable Chinese version uses `/?lang=zh`.
 
+On first visit, the interface follows the browser's preferred language. An explicit `?lang=en` or `?lang=zh` URL takes priority, and manual language changes update the URL so the choice survives refreshes.
+
 Canonical and social URLs resolve from the current origin at runtime. The static fallback metadata and sitemap use the production GitHub Pages URL so search and social crawlers receive absolute URLs before JavaScript runs.
 
 ## Local development

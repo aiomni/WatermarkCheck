@@ -39,8 +39,16 @@ function setLink(rel: string, href: string, hreflang?: string) {
   link.href = href
 }
 
+export function resolveLocale(search: string, languages: readonly string[]): SeoLocale {
+  const requestedLocale = new URLSearchParams(search).get('lang')?.toLowerCase()
+  if (requestedLocale === 'zh') return 'zh'
+  if (requestedLocale === 'en') return 'en'
+  return languages.some((language) => /^zh(?:-|$)/i.test(language)) ? 'zh' : 'en'
+}
+
 export function getInitialLocale(): SeoLocale {
-  return new URLSearchParams(window.location.search).get('lang') === 'zh' ? 'zh' : 'en'
+  const languages = navigator.languages?.length ? navigator.languages : [navigator.language]
+  return resolveLocale(window.location.search, languages)
 }
 
 export function updateSeo(locale: SeoLocale) {

@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 
 import { beforeEach, describe, expect, it } from 'vitest'
-import { getInitialLocale, updateSeo } from './seo'
+import { getInitialLocale, resolveLocale, updateSeo } from './seo'
 
 function prepareHead() {
   document.head.innerHTML = `
@@ -34,6 +34,17 @@ describe('localized SEO metadata', () => {
     expect(document.title).toContain('Invisible Unicode')
     expect(document.querySelector<HTMLLinkElement>('link[rel="canonical"]')?.href).toBe('http://localhost:3000/')
     expect(document.querySelector<HTMLLinkElement>('link[hreflang="zh-CN"]')?.href).toBe('http://localhost:3000/?lang=zh')
+  })
+
+  it('detects Chinese from the browser language when the URL has no override', () => {
+    expect(resolveLocale('', ['zh-CN', 'en-US'])).toBe('zh')
+    expect(resolveLocale('', ['zh-Hant-TW'])).toBe('zh')
+    expect(resolveLocale('', ['en-US', 'fr-FR'])).toBe('en')
+  })
+
+  it('gives an explicit URL language priority over the browser', () => {
+    expect(resolveLocale('?lang=en', ['zh-CN'])).toBe('en')
+    expect(resolveLocale('?lang=zh', ['en-US'])).toBe('zh')
   })
 
   it('publishes a distinct Chinese canonical and schema language', () => {

@@ -261,7 +261,14 @@ function App() {
   const t = copy[locale]
   const badges = useMemo(() => [[LockKeyhole, t.local], [Zap, t.instant], [Eye, t.explainable]] as const, [t])
   useEffect(() => () => { if (scanTimerRef.current !== null) window.clearTimeout(scanTimerRef.current) }, [])
-  useEffect(() => { updateSeo(locale) }, [locale])
+  useEffect(() => {
+    const url = new URL(window.location.href)
+    if (!url.searchParams.has('lang') && locale === 'zh') {
+      url.searchParams.set('lang', 'zh')
+      window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`)
+    }
+    updateSeo(locale)
+  }, [locale])
   const analyze = () => {
     if (!text.trim() || isScanning) return
     setIsScanning(true)
@@ -278,7 +285,7 @@ function App() {
   const changeLocale = (next: Locale) => {
     const url = new URL(window.location.href)
     if (next === 'zh') url.searchParams.set('lang', 'zh')
-    else url.searchParams.delete('lang')
+    else url.searchParams.set('lang', 'en')
     window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`)
     setLocale(next)
   }
